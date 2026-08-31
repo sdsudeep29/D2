@@ -1,0 +1,51 @@
+Timestamp,Name,Organization,Industry Sector,Functional Area,Experience,Email (optional),Q6,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15,Q16,Q17,Q18
+2026-08-12 01:00:00,Chitra Reddy,Parle Products,Food Processing,Supply Chain,5–10,chitra.reddy@parle.com,4,5,5,5,3,4,3,3,5,3,4,Yes,
+2026-08-29 08:00:00,Vikram Subramaniam,SAIL,Steel & Metals,Supply Chain,11–15,,4,3,4,3,3,4,4,5,5,3,3,Yes,
+2026-08-25 01:00:00,Swathi Menon,Bosch India,Auto Components,Supply Chain,More than 20,,5,5,5,5,4,4,2,3,4,3,4,Yes,
+2026-08-26 07:00:00,Sunil Gupta,Dr. Reddy's Labs,Pharmaceutical,Supply Chain,5–10,sunil.gupta@dr.com,4,3,4,6,4,4,3,2,5,4,5,Yes,
+2026-08-19 14:00:00,Swathi Krishnan,Parle Products,Food Processing,Procurement,11–15,swathi.krishnan@parle.com,4,4,3,5,4,3,3,3,4,4,5,Yes,
+2026-08-18 03:00:00,Geeta Subramaniam,Havells India,Electronics,Plant Leadership,11–15,geeta.subramaniam@havells.com,4,2,4,4,4,2,4,2,2,2,4,Yes,Digital traceability of the supply chain could be considered as a criterion.
+2026-08-12 11:00:00,Deepa Bhat,Welspun India,Textile,Quality,11–15,,5,2,5,5,4,5,6,3,4,3,3,Yes,Digital traceability of the supply chain could be considered as a criterion.
+2026-08-15 20:00:00,Sunita Desai,BHEL,Engineering & Machinery,Supply Chain,More than 20,,3,5,5,4,2,3,3,4,4,5,5,Yes,
+2026-08-15 16:00:00,Deepa Desai,Lupin Ltd,Pharmaceutical,Procurement,16–20,,4,4,2,6,3,4,2,2,4,3,3,Maybe,
+2026-08-12 18:00:00,Divya Sharma,Sundram Fasteners,Auto Components,Procurement,16–20,,3,5,4,3,4,5,3,4,3,5,4,Maybe,
+2026-08-21 14:00:00,Latha Nair,SAIL,Steel & Metals,Operations,16–20,,4,3,5,4,4,2,5,2,3,3,4,Maybe,
+2026-08-30 03:00:00,Rajesh Reddy,Britannia Industries,Food Processing,Operations,5–10,,4,4,4,4,4,4,4,4,4,4,5,No,
+2026-08-13 01:00:00,Swathi Pillai,Mahindra & Mahindra,Auto Components,Supply Chain,11–15,swathi.pillai@mahindra.com,4,3,5,5,4,4,3,2,4,3,4,No,
+2026-08-25 00:00:00,Balaji Krishnan,ITC Foods,Food Processing,Procurement,More than 20,,4,4,5,4,5,5,4,4,5,4,3,Yes,
+2026-08-15 15:00:00,Madhavi Sharma,Tata Motors,Auto Components,Plant Leadership,5–10,madhavi.sharma@tata.com,4,4,5,4,4,4,3,3,3,5,2,Yes,
+2026-08-21 11:00:00,Naveen Krishnan,Cipla Ltd,Pharmaceutical,Operations,5–10,naveen.krishnan@cipla.com,3,4,4,6,2,4,1,2,6,3,3,Yes,
+2026-08-15 08:00:00,Harish Gupta,Tata Motors,Auto Components,Supply Chain,5–10,harish.gupta@tata.com,4,5,4,4,3,4,3,4,5,5,4,Yes,Would like to see contract flexibility included somewhere in this framework.
+2026-08-11 22:00:00,Priya Iyer,Ashok Leyland,Auto Components,Procurement,5–10,,5,4,4,5,4,4,3,3,5,5,4,Yes,Would like to see contract flexibility included somewhere in this framework.
+2026-08-28 14:00:00,Arjun Krishnan,Raymond Ltd,Textile,Plant Leadership,5–10,,3,4,4,4,5,4,4,4,3,4,4,No,
+2026-08-22 16:00:00,Srinivas Sharma,Bosch India,Auto Components,Operations,More than 20,srinivas.sharma@bosch.com,4,3,4,4,4,3,5,4,4,5,2,No,
+2026-08-19 01:00:00,Preeti Subramaniam,Havells India,Electronics,Procurement,11–15,,4,4,3,4,3,4,3,2,3,4,4,Yes,
+2026-08-16 10:00:00,Nisha Narayan,BHEL,Engineering & Machinery,Supply Chain,16–20,,4,4,5,4,4,4,3,3,4,4,3,Maybe,
+2026-08-24 00:00:00,Preeti Mehta,Cipla Ltd,Pharmaceutical,Procurement,11–15,preeti.mehta@cipla.com,5,5,4,6,6,5,4,2,4,4,5,Yes,
+2026-08-11 14:00:00,Karthik Rao,Dr. Reddy's Labs,Pharmaceutical,Procurement,More than 20,karthik.rao@dr.com,4,4,3,6,3,4,1,3,7,3,3,Yes,
+2026-08-21 04:00:00,Priya Verma,Ashok Leyland,Auto Components,Quality,More than 20,,3,3,3,5,3,4,2,3,6,2,4,Maybe,
+2026-08-12 23:00:00,Sunita Gupta,Vardhman Textiles,Textile,Quality,11–15,sunita.gupta@vardhman.com,5,3,3,5,6,4,6,6,3,2,4,Maybe,Would like to see contract flexibility included somewhere in this framework.
+2026-08-23 11:00:00,Ganesh Subramaniam,Wipro GE Healthcare,Electronics,Procurement,11–15,ganesh.subramaniam@wipro.com,3,4,5,5,4,2,4,3,3,3,5,Yes,Would be useful to include labour compliance as a sub-factor under Lean & Sustainability.
+2026-08-18 03:00:00,Pooja Subramaniam,Sundram Fasteners,Auto Components,Operations,16–20,,4,4,4,4,4,3,3,3,4,5,4,Yes,Would like to see contract flexibility included somewhere in this framework.
+2026-08-20 11:00:00,Radhika Mehta,Raymond Ltd,Textile,Supply Chain,11–15,,5,5,5,4,5,4,4,4,4,4,4,Yes,
+2026-08-22 23:00:00,Madhavi Bhat,Ashok Leyland,Auto Components,Plant Leadership,5–10,madhavi.bhat@ashok.com,4,5,5,3,3,3,2,4,5,5,4,Maybe,Digital traceability of the supply chain could be considered as a criterion.
+2026-08-18 19:00:00,Ravi Shetty,ITC Foods,Food Processing,Plant Leadership,16–20,,5,4,4,5,5,5,3,3,4,2,4,Maybe,
+2026-08-21 01:00:00,Preeti Bhat,Jindal Steel,Steel & Metals,Supply Chain,11–15,preeti.bhat@jindal.com,5,4,5,4,3,3,4,3,4,4,3,No,
+2026-08-16 13:00:00,Karthik Menon,Thermax Ltd,Engineering & Machinery,Operations,More than 20,karthik.menon@thermax.com,5,4,3,4,3,4,3,4,4,3,4,Maybe,
+2026-08-26 14:00:00,Madhavi Joshi,Tata Motors,Auto Components,Quality,11–15,madhavi.joshi@tata.com,4,3,4,5,4,4,3,3,5,5,4,Yes,
+2026-08-26 20:00:00,Karthik Iyer,Lupin Ltd,Pharmaceutical,Supply Chain,More than 20,,3,4,3,5,4,3,4,3,4,2,4,No,Would like to see contract flexibility included somewhere in this framework.
+2026-08-15 09:00:00,Deepa Krishnan,JSW Steel,Steel & Metals,Supply Chain,5–10,,5,4,4,4,4,3,3,2,3,2,4,Maybe,Would be useful to include labour compliance as a sub-factor under Lean & Sustainability.
+2026-08-28 07:00:00,Harish Bhat,Wipro GE Healthcare,Electronics,Procurement,More than 20,harish.bhat@wipro.com,5,4,4,5,5,4,3,2,3,4,4,Maybe,
+2026-08-29 19:00:00,Ganesh Sharma,BHEL,Engineering & Machinery,Procurement,16–20,ganesh.sharma@bhel.com,4,5,4,5,4,4,3,3,4,4,4,Maybe,
+2026-08-24 07:00:00,Sneha Subramaniam,Welspun India,Textile,Plant Leadership,11–15,sneha.subramaniam@welspun.com,3,4,3,6,5,6,3,4,4,4,5,Yes,
+2026-08-17 07:00:00,Mohan Mehta,Biocon,Pharmaceutical,Quality,16–20,mohan.mehta@biocon.com,5,4,4,6,2,4,1,3,7,4,5,Yes,
+2026-08-13 11:00:00,Swathi Subramaniam,Lupin Ltd,Pharmaceutical,Supply Chain,11–15,swathi.subramaniam@lupin.com,4,5,4,5,4,4,3,3,5,3,5,Yes,
+2026-08-12 16:00:00,Deepa Pillai,Tata Motors,Auto Components,Operations,16–20,,5,4,4,4,4,4,3,4,4,4,5,Yes,Would be useful to include labour compliance as a sub-factor under Lean & Sustainability.
+2026-08-19 08:00:00,Latha Menon,Tata Steel,Steel & Metals,Quality,More than 20,latha.menon@tata.com,4,5,5,4,3,3,2,3,4,3,4,No,Geopolitical exposure of the supplier's own supply base is worth tracking.
+2026-08-26 11:00:00,Mahesh Joshi,JSW Steel,Steel & Metals,Procurement,5–10,mahesh.joshi@jsw.com,5,4,4,4,3,2,2,2,3,5,5,No,
+2026-08-24 07:00:00,Rajesh Chandran,Vardhman Textiles,Textile,Operations,16–20,rajesh.chandran@vardhman.com,4,4,3,4,5,5,5,5,4,4,4,Maybe,Financial stability of the supplier should perhaps get more emphasis.
+2026-08-21 09:00:00,Balaji Chandran,Bosch India,Auto Components,Quality,11–15,balaji.chandran@bosch.com,5,5,5,4,4,4,3,3,3,4,5,Yes,
+2026-08-27 22:00:00,Anita Shetty,Thermax Ltd,Engineering & Machinery,Procurement,5–10,anita.shetty@thermax.com,3,4,4,4,4,4,5,5,4,4,3,Yes,Would be useful to include labour compliance as a sub-factor under Lean & Sustainability.
+2026-08-14 10:00:00,Ganesh Iyer,Havells India,Electronics,Supply Chain,More than 20,ganesh.iyer@havells.com,4,5,5,4,5,4,5,5,3,5,4,Yes,
+2026-08-23 18:00:00,Kavitha Joshi,JSW Steel,Steel & Metals,Procurement,11–15,,4,5,3,3,3,2,4,3,4,2,4,Yes,
+2026-08-15 02:00:00,Chitra Gupta,BHEL,Engineering & Machinery,Quality,5–10,,3,4,3,4,3,3,5,3,3,3,4,Yes,Digital traceability of the supply chain could be considered as a criterion.
